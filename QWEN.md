@@ -1,0 +1,2 @@
+- Tampilan mobile
+- Untuk penyimpanan, gunakan localforage
